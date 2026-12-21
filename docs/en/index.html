@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-t-copy="Copy" data-t-copied="Copied" data-t-fail="Select the text and copy it" data-t-agree="I agree" data-t-agreed="Agreed">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make videos with AI</title>
+<meta name="description" content="A step-by-step guide to make a vertical video from your clips with Claude or ChatGPT. No code knowledge needed.">
+<link rel="alternate" hreflang="ar" href="../">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Barlow+Condensed:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body data-path="claude">
+
+<header class="cover">
+  <div class="wrap">
+    <div class="kicker"><span>EDITOR · Video 04</span><a href="../" lang="ar" hreflang="ar">العربية</a></div>
+    <h1 class="serif">Make the video<br><b>with AI.</b></h1>
+    <p>Make a vertical video from your clips. You do not need to know code. The AI writes the code. You make the decisions.</p>
+    <div class="switch-row">
+      <p>Choose your app to start:</p>
+      <div class="switch" role="group" aria-label="Choose your app">
+        <button type="button" data-set="claude" aria-pressed="true">Claude</button>
+        <button type="button" data-set="chatgpt" aria-pressed="false">ChatGPT</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Guides">
+  <div class="wrap">
+    <a href="#setup"><span><b>01</b>Setup</span></a>
+    <a href="#skills"><span><b>02</b>Skills</span></a>
+    <a href="#make"><span><b>03</b>Video</span></a>
+    <a href="#links">Links</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section class="agree" aria-labelledby="agree-h">
+  <h2 class="serif" id="agree-h">Our agreement</h2>
+  <p>AI is a strong tool. It can guide you through each step of this guide.</p>
+  <p>If a step is not clear, do not stop. Give this page to your AI and ask your question.</p>
+  <div class="prompt"><div class="lbl">Ask your AI<button class="copy" type="button" aria-label="Copy the question message">Copy</button></div><pre>Read this guide: <span data-url>https://walidzein.github.io/make-videos-with-ai/en/</span>
+I am at guide [number], step [number].
+My question: [write your question here]</pre></div>
+  <p>You can also attach a screenshot of your screen.</p>
+  <div class="sign"><button type="button" aria-pressed="false">I agree</button></div>
+</section>
+
+<details class="which">
+  <summary>Which app do I need?</summary>
+  <div style="overflow-x:auto">
+  <table class="compare">
+    <thead><tr><th></th><th class="c">Claude</th><th class="g">ChatGPT</th></tr></thead>
+    <tbody>
+      <tr><td>App</td><td>Claude desktop app, Code tab</td><td>ChatGPT desktop app, Codex</td></tr>
+      <tr><td>Plan</td><td>Pro or Max</td><td>Plus or Pro (for video)</td></tr>
+      <tr><td>Video and sound</td><td>Cannot watch video or hear sound. It uses the watch skill.</td><td>Can watch video and hear sound.</td></tr>
+      <tr><td>Pictures</td><td>Draws simple pictures in code. Cannot make photos.</td><td>Makes pictures and photos.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</details>
+
+<!-- ================= 01 ================= -->
+<section class="guide" id="setup">
+  <div class="g-head">
+    <div class="g-num">01</div>
+    <h2 class="serif">Set up the app</h2>
+    <p>Do this one time.</p>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <h3>Get a paid plan</h3>
+      <div class="only claude"><p>Go to <a href="https://claude.ai/upgrade">claude.ai/upgrade</a>. Use <strong>Pro</strong> or <strong>Max</strong>.</p></div>
+      <div class="only chatgpt"><p>Codex is in all ChatGPT plans. To let it watch video, use <strong>Plus</strong> or <strong>Pro</strong>. Go to <a href="https://chatgpt.com/#pricing">chatgpt.com</a>.</p></div>
+    </li>
+
+    <li>
+      <h3>Install the desktop app</h3>
+      <div class="only claude"><p>Download the app from <a href="https://claude.ai/download">claude.ai/download</a>. Install it. Sign in.</p>
+        <figure class="fig"><div class="img"><img src="../assets/img/download-claude.jpg" alt="The Claude download page, with Download buttons for macOS and Windows" loading="lazy" width="1600" height="1000">
+          <i class="pin" style="--x:50.5%;--y:47.9%">1</i><i class="pin" style="--x:50.5%;--y:56.6%">2</i></div>
+          <ol><li><i>1</i>Mac</li><li><i>2</i>Windows</li></ol></figure></div>
+      <div class="only chatgpt"><p>Download the app from <a href="https://chatgpt.com/download/">chatgpt.com/download</a>. Install it. Sign in. Select <strong>Codex</strong>.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>ChatGPT app after sign-in
+          <div class="callouts"><span><i>1</i>Codex in the side bar</span></div></div></div></div>
+    </li>
+
+    <li>
+      <h3>Make an empty folder</h3>
+      <p>Make one folder for each video. For example: <strong>Documents › Videos › my-first-video</strong>. Keep the folder empty for now.</p>
+    </li>
+
+    <li>
+      <h3>Open the folder in the app</h3>
+      <div class="only claude"><p>Select <strong>Code</strong>. Choose <strong>Local</strong>. Select <strong>Open folder</strong>. Choose your video folder.</p>
+        <div class="shot"><div><b>SCREENSHOT · CLAUDE</b>Code tab with a folder open
+          <div class="callouts"><span><i>1</i>Code</span><span><i>2</i>Local</span><span><i>3</i>Open folder</span><span><i>4</i>Message box</span></div></div></div></div>
+      <div class="only chatgpt"><p>In Codex, select <strong>Open folder</strong>. Choose your video folder.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>Codex with a folder open
+          <div class="callouts"><span><i>1</i>Open folder</span><span><i>2</i>Folder name</span><span><i>3</i>Message box</span></div></div></div></div>
+    </li>
+
+    <li>
+      <h3>Let the AI install the programs</h3>
+      <p>Copy this message. Send it. When the AI asks to run a command, read the request. Do not type your password in the chat.</p>
+      <div class="prompt"><div class="lbl">Setup<button class="copy" type="button" aria-label="Copy the setup message">Copy</button></div><pre>Set up this folder for video work.
+1. Check which of these programs I have: Node.js 22.19 or later, Python 3.10 or later, ffmpeg and yt-dlp.
+2. List each missing program, where it comes from and what it changes on my computer. Wait for my approval.
+3. Install the programs that I approve.
+4. Make these folders: footage, references, assets, sound, drafts, final.
+5. If you need my password, stop. Tell me why.
+6. Write these rules in <span class="claude">CLAUDE.md</span><span class="chatgpt">AGENTS.md</span>, and follow them in every task:
+   - Files that only you read or write are Markdown (.md).
+   - When I must read, check or choose something, make an HTML page and open it in my browser.
+7. Give me a short list of what you installed.</pre></div>
+      <p>From now on, the AI keeps its notes in .md files. When you must read or choose something, it opens a page in your browser.</p>
+      <p>Copy your clips into the <strong>footage</strong> folder. If you record sound on a separate microphone, copy that file too. Keep the original files.</p>
+      <div class="shot"><div><b>SCREENSHOT</b>The video folder in Finder or File Explorer
+        <div class="callouts"><span><i>1</i>Six new folders</span><span><i>2</i>Clips in footage</span></div></div></div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= 02 ================= -->
+<section class="guide" id="skills">
+  <div class="g-head">
+    <div class="g-num">02</div>
+    <h2 class="serif">Install the video skills</h2>
+    <p>A skill teaches the AI one job.</p>
+  </div>
+
+  <div class="skills">
+    <div class="row"><div class="nm"><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></div><div><div class="what">Builds the video from code and exports the MP4. It has about 450 reusable parts.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/WalidZein/make-videos-with-ai/tree/main/skills/storyboard">storyboard</a></div><div><div class="what">Plans the video with you: a style sheet, a storyboard and a record of each decision.</div><div class="for">My skill, made for this guide.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/Barty-Bart/motion-graphics">sound-effects</a></div><div><div class="what">Adds sound effects from a free library. Sets the loudness.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/LottieFiles/motion-design-skill">motion-design</a></div><div><div class="what">Teaches good timing and smooth movement.</div></div></div>
+    <div class="row claude"><div class="nm"><a href="https://github.com/bradautomates/claude-video">watch</a></div><div><div class="what">Turns a video into pictures and a transcript, so Claude can read it.</div><div class="for">For Claude. ChatGPT does not need it.</div></div></div>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <h3>Send the install message</h3>
+      <div class="prompt claude"><div class="lbl">Install skills · Claude<button class="copy" type="button" aria-label="Copy the install message for Claude">Copy</button></div><pre>Install these skills in this folder only. Read each GitHub page. Use the install steps on that page.
+- HyperFrames, the core skills: https://github.com/heygen-com/hyperframes
+- storyboard: https://github.com/WalidZein/make-videos-with-ai
+- sound-effects only, from https://github.com/Barty-Bart/motion-graphics
+- motion-design: https://github.com/LottieFiles/motion-design-skill
+- watch: https://github.com/bradautomates/claude-video
+Ask me before you install something for all my projects.
+Tell me what each install command does before you run it.
+At the end, list the skill names.</pre></div>
+      <div class="prompt chatgpt"><div class="lbl">Install skills · ChatGPT<button class="copy" type="button" aria-label="Copy the install message for ChatGPT">Copy</button></div><pre>Install these skills in this folder only, so that Codex can use them. Read each GitHub page. Use the install steps on that page.
+- HyperFrames, the core skills: https://github.com/heygen-com/hyperframes
+- storyboard: https://github.com/WalidZein/make-videos-with-ai
+- sound-effects only, from https://github.com/Barty-Bart/motion-graphics
+- motion-design: https://github.com/LottieFiles/motion-design-skill
+Ask me before you install something for all my projects.
+Tell me what each install command does before you run it.
+At the end, list the skill names.</pre></div>
+      <div class="example claude"><span>You should see</span><code>hyperframes, storyboard, sound-effects, motion-design, watch</code></div>
+      <div class="example chatgpt"><span>You should see</span><code>hyperframes, storyboard, sound-effects, motion-design</code></div>
+    </li>
+
+    <li>
+      <h3>Restart the app</h3>
+      <p>Close the app. Open it again. Open your video folder.</p>
+    </li>
+
+    <li>
+      <h3>Test the video export</h3>
+      <div class="prompt"><div class="lbl">Test export<button class="copy" type="button" aria-label="Copy the test export message">Copy</button></div><pre>Use HyperFrames. Make a 5-second vertical video, 1080 × 1920. Show the word "Hello" on a dark red background. Export it as drafts/hello.mp4. Open the file.</pre></div>
+      <p>You see a red video with the word “Hello”. If you get an error, send: <em>“Fix the first error. Run the same test again.”</em></p>
+    </li>
+
+    <li>
+      <h3>Test that the AI understands your speech</h3>
+      <div class="only claude">
+        <p>Your camera clips usually have no captions. The watch skill needs a transcription program on your computer.</p>
+        <div class="prompt"><div class="lbl">Test speech · Claude<button class="copy" type="button" aria-label="Copy the speech test for Claude">Copy</button></div><pre>Use the watch skill. Use local transcription on my computer. Do not send my clips to another service without my approval.
+Test the first 10 seconds of one clip in the footage folder. Show me the exact words and their times.
+If you cannot do this, stop. Tell me what you need.</pre></div>
+        <p>Check the words. If you speak Arabic, test a clip in Arabic. This step was tested on a Mac only.</p>
+      </div>
+      <div class="only chatgpt">
+        <p>Select <strong>GPT‑6.3 Astra</strong> as the model. Attach one MP4 or WebM clip. The limit is 512 MB.</p>
+        <div class="prompt"><div class="lbl">Test speech · ChatGPT<button class="copy" type="button" aria-label="Copy the speech test for ChatGPT">Copy</button></div><pre>Watch the clip that I attached. Tell me the first sentence that I say, with its time. Tell me what I do on screen.</pre></div>
+        <p>For a larger clip, ask Codex to make a smaller review copy. The times must stay the same as the original.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>Model menu and attach button
+          <div class="callouts"><span><i>1</i>Model: GPT‑6.3 Astra</span><span><i>2</i>Attach</span></div></div></div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= 03 ================= -->
+<section class="guide" id="make">
+  <div class="g-head">
+    <div class="g-num">03</div>
+    <h2 class="serif">Make the video</h2>
+    <p>You decide. The AI builds.</p>
+  </div>
+  <div class="flow"><b>Plan</b> → <b>Review a small draft</b> → <b>Export at full size</b></div>
+
+  <h3 class="serif part">Part A · Plan</h3>
+  <ol class="steps">
+    <li>
+      <h3>Get a transcript of your clips</h3>
+      <div class="prompt"><div class="lbl">Clips<button class="copy" type="button" aria-label="Copy the clips message">Copy</button></div><pre><span class="claude">Use the watch skill with local transcription. </span>Watch each clip in the footage folder. For each clip, write:
+- the exact words that I say, with the start time of each sentence
+- what I do on screen
+- mistakes and repeated lines
+Keep my words in my language. Save it as clips.md.
+Make a page that shows each clip with its transcript. Open it in my browser.</pre></div>
+      <div class="only chatgpt"><p>If Codex cannot open a clip, attach it to the message.</p></div>
+    </li>
+
+    <li>
+      <h3>Align the microphone sound</h3>
+      <p>Do this step only if you recorded sound on a separate microphone.</p>
+      <div class="prompt"><div class="lbl">Microphone<button class="copy" type="button" aria-label="Copy the microphone message">Copy</button></div><pre>Align the microphone file to each clip. Make a 10-second sample with the camera picture and the microphone sound. Open it for me. Wait for my approval.</pre></div>
+      <p>Play the sample. The lips must move with the sound.</p>
+    </li>
+
+    <li>
+      <h3>Choose the takes</h3>
+      <div class="prompt"><div class="lbl">Cut list<button class="copy" type="button" aria-label="Copy the cut list message">Copy</button></div><pre>Make a page that shows each line of my script with all its takes. I must be able to play each take on the page. Open it in my browser.
+Wait for my choices. Save them in cut-list.md.</pre></div>
+      <div class="example"><span>One row of the page</span><code>3 · “AI can edit now” · clip_0942.mp4 · 12.40 – 15.10</code></div>
+    </li>
+
+    <li>
+      <h3>Describe a style that you like</h3>
+      <p>Find 1 to 3 videos with a look that you like. Save them in the <strong>references</strong> folder.</p>
+      <div class="prompt"><div class="lbl">References<button class="copy" type="button" aria-label="Copy the references message">Copy</button></div><pre><span class="claude">Use the watch skill. </span>Study each video in the references folder. Describe only what you can see<span class="chatgpt"> and hear</span>: colours, type, layout, speed of movement, movements that repeat<span class="chatgpt">, sounds</span>.
+Mark each font name as an estimate. Save it as references.md.
+Make a page with one still from each video and its description. Open it in my browser.</pre></div>
+      <div class="only claude"><p>Claude cannot hear the references. Add one sentence about the sounds that you like.</p></div>
+      <div class="v04"><em>In Video 04</em>I used my own library of saved styles, for example “Red Paper Tabletop” and “Follow the Line”.</div>
+    </li>
+
+    <li>
+      <h3>Choose the look: the style sheet</h3>
+      <p>The style sheet is a web page. It shows each important moment as a short animation, with options to choose from.</p>
+      <div class="prompt"><div class="lbl">Style sheet<button class="copy" type="button" aria-label="Copy the style sheet message">Copy</button></div><pre>Use the storyboard skill. Make a style sheet from references.md and cut-list.md.
+For each important moment, make three options as short animations: A, B and C. Use placeholder pictures for now.
+Use fonts from Google Fonts or Fontshare.
+Open the page in my browser. Wait for my reply.
+Save each of my choices in DECISIONS.md, with the date.</pre></div>
+      <div class="example"><span>Example reply</span>Moment 2: B. Make the text larger.</div>
+      <figure class="fig"><div class="img"><img src="../assets/img/stylesheet.jpg" alt="One moment of the Video 04 style sheet: the take on the left, the description and two options on the right" loading="lazy" width="1600" height="1075">
+        <i class="pin" style="--x:39%;--y:68.7%">1</i><i class="pin" style="--x:75%;--y:9%">2</i><i class="pin" style="--x:39%;--y:78%">3</i><i class="pin" style="--x:89%;--y:9%">4</i></div>
+        <ol><li><i>1</i>Options</li><li><i>2</i>Play</li><li><i>3</i>Your notes</li><li><i>4</i>Copy your notes for the AI</li></ol>
+        <figcaption>The style sheet for Video 04, after 13 rounds.</figcaption></figure>
+    </li>
+
+    <li>
+      <h3>Check every line: the storyboard</h3>
+      <p>The storyboard shows each line of the cut as one frame, with its picture, text, animation and sound.</p>
+      <div class="prompt"><div class="lbl">Storyboard<button class="copy" type="button" aria-label="Copy the storyboard message">Copy</button></div><pre>Use the storyboard skill. Make the storyboard from cut-list.md and DECISIONS.md.
+Show one frame for each line: my clip, the animation in the chosen style and the sound effects.
+Open the page in my browser. Wait for my approval before you build the video.</pre></div>
+      <figure class="fig"><div class="img"><img src="../assets/img/storyboard.jpg" alt="The sample storyboard: each panel has a frame, the spoken line, the sound and a comment box" loading="lazy" width="1600" height="1200">
+        <i class="pin" style="--x:19%;--y:32%">1</i><i class="pin" style="--x:73%;--y:33%">2</i><i class="pin" style="--x:34%;--y:51%">3</i><i class="pin" style="--x:26%;--y:56.4%">4</i></div>
+        <ol><li><i>1</i>Frame</li><li><i>2</i>Spoken line</li><li><i>3</i>Play the sound</li><li><i>4</i>Your comment</li></ol>
+        <figcaption>The sample storyboard that comes with the skill.</figcaption></figure>
+      <p>Write a comment on each frame that you want to change. At the end of the page, select <strong>Copy all comments</strong>. Paste them into the chat.</p>
+    </li>
+  </ol>
+
+  <h3 class="serif part">Part B · Build</h3>
+  <ol class="steps" style="counter-reset:s 6">
+    <li>
+      <h3>Get the pictures</h3>
+      <div class="only claude">
+        <p><a href="https://support.claude.com/en/articles/9002504-can-claude-produce-images">Claude draws icons, charts and buttons in code</a>. It cannot make photos.</p>
+        <ul>
+          <li>For a simple icon or shape, ask Claude to draw it in code.</li>
+          <li>For a photo, make it in another app. Save the file in <strong>assets</strong>.</li>
+        </ul>
+      </div>
+      <div class="only chatgpt">
+        <p>Ask for one picture first. Check the style. Then ask for the rest.</p>
+        <div class="prompt"><div class="lbl">Pictures<button class="copy" type="button" aria-label="Copy the pictures message">Copy</button></div><pre>Make the first picture that the storyboard needs. Save it in the assets folder. Wait for my approval before you make the others. Use a transparent background only for cut-out objects.</pre></div>
+        <p>If Codex cannot make pictures, make them in ChatGPT. Save each file in <strong>assets</strong>.</p>
+      </div>
+      <div class="v04"><em>In Video 04</em>The cursor, the skip button and the dial are drawn in code.</div>
+      <p>Optional: the paid <a href="https://github.com/higgsfield-ai/skills">higgsfield-generate</a> skill makes AI video, for example a new camera angle. Ask for the price before each job.</p>
+    </li>
+
+    <li>
+      <h3>Add the sound effects</h3>
+      <div class="prompt"><div class="lbl">Sound<button class="copy" type="button" aria-label="Copy the sound message">Copy</button></div><pre>Use the sound-effects skill. Add a sound only where it helps the viewer. Keep my voice clear.
+Make a page that lists each sound with its time. I must be able to play each sound on the page. Open it in my browser.
+Wait for my approval. Save the approved list as sound/cues.md.</pre></div>
+      <div class="only claude"><p>Claude cannot hear the result. Listen yourself, on headphones and on a phone speaker.</p></div>
+      <div class="only chatgpt"><p>Ask Codex to listen to the mix. Then listen yourself, on headphones and on a phone speaker.</p></div>
+    </li>
+
+    <li>
+      <h3>Export a 480p draft</h3>
+      <p>A small draft exports fast. Find the problems at this size.</p>
+      <div class="prompt"><div class="lbl">Draft<button class="copy" type="button" aria-label="Copy the draft message">Copy</button></div><pre>Use HyperFrames. Build the video from cut-list.md, DECISIONS.md, the approved pictures in assets and sound/cues.md.
+Export it at 480 × 854, 30 frames per second, to the drafts folder.
+Use the next unused name: draft-v01.mp4, draft-v02.mp4 and so on. Do not replace a file. Open the draft for me.</pre></div>
+    </li>
+
+    <li>
+      <h3>Review and fix</h3>
+      <p>Watch the draft. Write each note with its time. Send all notes in one message.</p>
+      <div class="example"><span>Example note</span>At 0:42, the text is too small.</div>
+      <div class="only claude"><p>Then send: <em>“Use the watch skill on the new draft. Check each note.”</em></p></div>
+      <div class="only chatgpt"><p>Then send: <em>“Watch the new draft. Check each note.”</em></p></div>
+      <p>Do this again until you like the draft.</p>
+      <div class="v04"><em>In Video 04</em>Claude built the video. A second AI watched each draft and checked it.</div>
+    </li>
+  </ol>
+
+  <h3 class="serif part">Part C · Finish</h3>
+  <ol class="steps" style="counter-reset:s 10">
+    <li>
+      <h3>Export the full size</h3>
+      <div class="prompt"><div class="lbl">Final export<button class="copy" type="button" aria-label="Copy the final export message">Copy</button></div><pre>Make a page that shows each file in the drafts folder. I must be able to play each draft on the page. Open it in my browser. Wait for me to tell you which one I approve.
+Then export that version at 1080 × 1920 from my original clips, not from the draft. Do not change the cut, the timing or the sounds.
+Save it in the final folder with the next unused name: final-v01.mp4, final-v02.mp4 and so on.</pre></div>
+      <div class="v04"><em>In Video 04</em>The final came from the 4K clips. A small draft that is made larger looks soft.</div>
+    </li>
+
+    <li>
+      <h3>Check before you post</h3>
+      <div class="prompt"><div class="lbl">Final check<button class="copy" type="button" aria-label="Copy the final check message">Copy</button></div><pre>Check the newest file in the final folder.
+1. Check all frames for flashes and frozen frames. Note the times.
+2. Check the spelling of all text.
+3. Measure the loudness. My target is about -14 LUFS.
+Make a report page with the file name, each problem, its time and a still of the frame. Open it in my browser.
+Ask me before you change the approved sound.</pre></div>
+      <p>Send the file to your phone. Open the post preview in Instagram or TikTok. Make sure that the buttons do not cover the text.</p>
+      <div class="shot"><div><b>SCREENSHOT</b>Post preview on a phone
+        <div class="callouts"><span><i>1</i>App buttons</span><span><i>2</i>Text clear of the buttons</span></div></div></div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= LINKS ================= -->
+<section class="guide" id="links" style="padding-bottom:0">
+  <div class="g-head plain"><h2 class="serif">All links</h2></div>
+  <div class="table-box">
+  <table class="compare links">
+    <tbody>
+      <tr><td>Claude app</td><td><a href="https://claude.ai/download">claude.ai/download</a></td></tr>
+      <tr><td>ChatGPT app (Codex)</td><td><a href="https://chatgpt.com/download/">chatgpt.com/download</a></td></tr>
+      <tr><td>HyperFrames</td><td><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyperframes</a></td></tr>
+      <tr><td>storyboard</td><td><a href="https://github.com/WalidZein/make-videos-with-ai">github.com/WalidZein/make-videos-with-ai</a></td></tr>
+      <tr><td>sound-effects</td><td><a href="https://github.com/Barty-Bart/motion-graphics">github.com/Barty-Bart/motion-graphics</a></td></tr>
+      <tr><td>motion-design</td><td><a href="https://github.com/LottieFiles/motion-design-skill">github.com/LottieFiles/motion-design-skill</a></td></tr>
+      <tr><td>watch (Claude)</td><td><a href="https://github.com/bradautomates/claude-video">github.com/bradautomates/claude-video</a></td></tr>
+      <tr><td>higgsfield-generate (paid)</td><td><a href="https://github.com/higgsfield-ai/skills">github.com/higgsfield-ai/skills</a></td></tr>
+      <tr><td>Fonts</td><td><a href="https://fonts.google.com">Google Fonts</a> · <a href="https://www.fontshare.com">Fontshare</a></td></tr>
+      <tr><td>Free sounds</td><td><a href="https://freesound.org">Freesound</a> (Creative Commons 0) · <a href="https://kenney.nl/assets/category:Audio">Kenney</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="font-size:13px;color:var(--ink-3)">Licences and prices change. Check each site before you post a video for a business.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">Make the video with AI · <a href="https://github.com/WalidZein/make-videos-with-ai">Source on GitHub</a></div></footer>
+<script src="../assets/guide.js"></script>
+</body>
+</html>
