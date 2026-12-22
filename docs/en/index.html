@@ -82,16 +82,21 @@ My question: [write your question here]</pre></div>
 
     <li>
       <h3>Install the desktop app</h3>
-      <div class="only claude"><p>Download the app from <a href="https://claude.ai/download">claude.ai/download</a>. Install it. Sign in.</p>
+      <div class="only claude"><p>Download the app from <a href="https://claude.ai/download">claude.ai/download</a>. Install it.</p>
         <figure class="fig"><div class="img"><img src="../assets/img/download-claude.jpg" alt="The Claude download page, with Download buttons for macOS and Windows" loading="lazy" width="1600" height="1000">
           <i class="pin" style="--x:50.5%;--y:47.9%">1</i><i class="pin" style="--x:50.5%;--y:56.6%">2</i></div>
-          <ol><li><i>1</i>Mac</li><li><i>2</i>Windows</li></ol></figure></div>
-      <div class="only chatgpt"><p>Download the app from <a href="https://chatgpt.com/download/">chatgpt.com/download</a>. Install it. Sign in. Select <strong>Codex</strong>.</p>
+          <ol><li><i>1</i>Mac</li><li><i>2</i>Windows</li></ol></figure>
+        <p>Open the app. Sign in.</p>
+        <figure class="fig" style="max-width:360px"><div class="img"><img src="../assets/img/claude-signin.jpg" alt="The Claude app sign-in window" loading="lazy" width="600" height="600">
+          <i class="pin" style="--x:14%;--y:34.2%">1</i></div>
+          <ol><li><i>1</i>Continue with Google, or use your email</li></ol></figure></div>
+      <div class="only chatgpt"><p>Download the app from <a href="https://chatgpt.com/download/">chatgpt.com/download</a>. Install it. Sign in. Select <strong>Codex</strong> at the top left.</p>
         <figure class="fig"><div class="img"><img src="../assets/img/download-chatgpt.jpg" alt="The ChatGPT download page, with the Download for macOS button" loading="lazy" width="1280" height="800">
           <i class="pin" style="--x:50%;--y:57.5%">1</i></div>
           <ol><li><i>1</i>Download for macOS</li></ol></figure>
-        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>ChatGPT app after sign-in
-          <div class="callouts"><span><i>1</i>Codex in the side bar</span></div></div></div></div>
+        <figure class="fig"><div class="img"><img src="../assets/img/codex.jpg" alt="The ChatGPT app with Codex selected at the top left" loading="lazy" width="1280" height="820">
+          <i class="pin" style="--x:9.5%;--y:8.4%">1</i></div>
+          <ol><li><i>1</i>Codex</li></ol></figure></div>
     </li>
 
     <li>
@@ -104,9 +109,10 @@ My question: [write your question here]</pre></div>
       <div class="only claude"><p>Select <strong>Code</strong>. Choose <strong>Local</strong>. Select <strong>Open folder</strong>. Choose your video folder.</p>
         <div class="shot"><div><b>SCREENSHOT · CLAUDE</b>Code tab with a folder open
           <div class="callouts"><span><i>1</i>Code</span><span><i>2</i>Local</span><span><i>3</i>Open folder</span><span><i>4</i>Message box</span></div></div></div></div>
-      <div class="only chatgpt"><p>In Codex, select <strong>Open folder</strong>. Choose your video folder.</p>
-        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>Codex with a folder open
-          <div class="callouts"><span><i>1</i>Open folder</span><span><i>2</i>Folder name</span><span><i>3</i>Message box</span></div></div></div></div>
+      <div class="only chatgpt"><p>Above the message box, make sure that <strong>This computer</strong> is selected. Select the folder button. Choose your video folder.</p>
+        <figure class="fig"><div class="img"><img src="../assets/img/codex.jpg" alt="Codex with a folder open: This computer, the folder button and the message box" loading="lazy" width="1280" height="820">
+          <i class="pin" style="--x:37.9%;--y:79.3%">1</i><i class="pin" style="--x:47.7%;--y:79.3%">2</i><i class="pin" style="--x:60%;--y:89%">3</i></div>
+          <ol><li><i>1</i>This computer</li><li><i>2</i>Your folder</li><li><i>3</i>Message box</li></ol></figure></div>
     </li>
 
     <li>
@@ -124,8 +130,9 @@ My question: [write your question here]</pre></div>
 7. Give me a short list of what you installed.</pre></div>
       <p>From now on, the AI keeps its notes in .md files. When you must read or choose something, it opens a page in your browser.</p>
       <p>Copy your clips into the <strong>footage</strong> folder. If you record sound on a separate microphone, copy that file too. Keep the original files.</p>
-      <div class="shot"><div><b>SCREENSHOT</b>The video folder in Finder or File Explorer
-        <div class="callouts"><span><i>1</i>Six new folders</span><span><i>2</i>Clips in footage</span></div></div></div>
+      <figure class="fig"><div class="img"><img src="../assets/img/finder.jpg" alt="The video folder in Finder with six folders: assets, drafts, final, footage, references, sound" loading="lazy" width="920" height="436">
+          <i class="pin" style="--x:18.5%;--y:24%">1</i><i class="pin" style="--x:64.5%;--y:14%">2</i></div>
+          <ol><li><i>1</i>The six folders</li><li><i>2</i>Put your clips in footage</li></ol></figure>
     </li>
   </ol>
 </section>
@@ -191,11 +198,12 @@ If you cannot do this, stop. Tell me what you need.</pre></div>
         <p>Check the words. If you speak Arabic, test a clip in Arabic. This step was tested on a Mac only.</p>
       </div>
       <div class="only chatgpt">
-        <p>Select <strong>GPT‑6.3 Astra</strong> as the model. Attach one MP4 or WebM clip. The limit is 512 MB.</p>
+        <p>Select the model name at the bottom right. Choose <strong>GPT‑6.3 Astra</strong>. Select <strong>+</strong> and attach one MP4 or WebM clip. The limit is 512 MB.</p>
         <div class="prompt"><div class="lbl">Test speech · ChatGPT<button class="copy" type="button" aria-label="Copy the speech test for ChatGPT">Copy</button></div><pre>Watch the clip that I attached. Tell me the first sentence that I say, with its time. Tell me what I do on screen.</pre></div>
         <p>For a larger clip, ask Codex to make a smaller review copy. The times must stay the same as the original.</p>
-        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>Model menu and attach button
-          <div class="callouts"><span><i>1</i>Model: GPT‑6.3 Astra</span><span><i>2</i>Attach</span></div></div></div>
+        <figure class="fig"><div class="img"><img src="../assets/img/codex.jpg" alt="Codex message box with the attach button and the model name" loading="lazy" width="1280" height="820">
+          <i class="pin" style="--x:77.7%;--y:86%">1</i><i class="pin" style="--x:31%;--y:95.4%">2</i></div>
+          <ol><li><i>1</i>Model</li><li><i>2</i>Attach (+)</li></ol></figure>
       </div>
     </li>
   </ol>
