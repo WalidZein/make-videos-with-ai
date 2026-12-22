@@ -2,8 +2,9 @@
 
 A step-by-step guide to make a vertical video from your own clips with **Claude** or **ChatGPT (Codex)**, plus the **storyboard** skill that the guide uses. No code knowledge needed.
 
-- **Guide (Arabic):** https://walidzein.github.io/make-videos-with-ai/
-- **Guide (English):** https://walidzein.github.io/make-videos-with-ai/en/
+- **Guide:** https://walidzein.github.io/make-videos-with-ai/ (asks for Arabic or English)
+- **Arabic:** https://walidzein.github.io/make-videos-with-ai/ar/
+- **English:** https://walidzein.github.io/make-videos-with-ai/en/
 
 دليل خطوة بخطوة تعمل بيه فيديو من الكليبات بتاعتك بالـ AI، ومعاه الـ storyboard skill.
 
@@ -32,7 +33,7 @@ The skill's scripts need Node.js and Google Chrome. They are bash scripts; on Wi
 | Path | What it is |
 |---|---|
 | `skills/storyboard/` | The skill: `SKILL.md`, references, the storyboard page template and scripts |
-| `docs/` | The guide, served by GitHub Pages (`index.html` Arabic, `en/` English) |
+| `docs/` | The guide, served by GitHub Pages (`index.html` chooses the language, `ar/` Arabic, `en/` English) |
 
 ## Licence
 

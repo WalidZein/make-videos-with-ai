@@ -9,6 +9,7 @@
   };
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function put(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  put('guide-lang', root.lang === 'ar' ? 'ar' : 'en');
 
   /* Claude / ChatGPT path */
   function setPath(p) {

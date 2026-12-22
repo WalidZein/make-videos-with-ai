@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-t-copy="انسخ" data-t-copied="اتنسخ" data-t-fail="حدّد النص وانسخه بنفسك" data-t-agree="موافق" data-t-agreed="اتفقنا">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اعمل الفيديو بالـ AI</title>
+<meta name="description" content="دليل خطوة بخطوة تعمل بيه فيديو طولي من الكليبات بتاعتك باستخدام Claude أو ChatGPT، من غير ما تعرف برمجة.">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Barlow+Condensed:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body data-path="claude">
+
+<header class="cover">
+  <div class="wrap">
+    <div class="kicker"><span>EDITOR · Video 04</span><a href="../en/" lang="en" hreflang="en">English</a></div>
+    <h1 class="serif">اعمل الفيديو<br>بالـ&nbsp;<i>AI</i></h1>
+    <p>اعمل فيديو طولي من الكليبات بتاعتك. مش محتاج تعرف برمجة. الـ AI بيكتب الكود، وإنت اللي بتاخد القرارات.</p>
+    <div class="switch-row">
+      <p>اختار الـ app بتاعك عشان تبدأ:</p>
+      <div class="switch" role="group" aria-label="اختار الـ app">
+        <button type="button" data-set="claude" aria-pressed="true">Claude</button>
+        <button type="button" data-set="chatgpt" aria-pressed="false">ChatGPT</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="الأدلة">
+  <div class="wrap">
+    <a href="#setup"><span><b>01</b>التجهيز</span></a>
+    <a href="#skills"><span><b>02</b>الـ skills</span></a>
+    <a href="#make"><span><b>03</b>الفيديو</span></a>
+    <a href="#links">اللينكات</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section class="agree" aria-labelledby="agree-h">
+  <h2 class="serif" id="agree-h">اتفاقنا</h2>
+  <p>الـ AI أداة قوية. يقدر يمشي معاك في كل خطوة في الدليل ده.</p>
+  <p>لو خطوة مش واضحة، ما تقفش. ادّي الصفحة دي للـ AI بتاعك واسأله.</p>
+  <div class="prompt"><div class="lbl">اسأل الـ AI<button class="copy" type="button" aria-label="انسخ رسالة السؤال">انسخ</button></div><pre>اقرا الدليل ده: <span data-url>https://walidzein.github.io/make-videos-with-ai/ar/</span>
+أنا في الدليل رقم [ ]، الخطوة رقم [ ].
+سؤالي: [اكتب سؤالك هنا]</pre></div>
+  <p>تقدر كمان تبعت screenshot من الشاشة بتاعتك.</p>
+  <div class="sign"><button type="button" aria-pressed="false">موافق</button></div>
+</section>
+
+<details class="which">
+  <summary>أنهي app أستخدم؟</summary>
+  <div style="overflow-x:auto">
+  <table class="compare">
+    <thead><tr><th></th><th class="c">Claude</th><th class="g">ChatGPT</th></tr></thead>
+    <tbody>
+      <tr><td>الـ app</td><td>Claude desktop app، تاب Code</td><td>ChatGPT desktop app، جوّاه Codex</td></tr>
+      <tr><td>الاشتراك</td><td>Pro أو Max</td><td>Plus أو Pro (عشان الفيديو)</td></tr>
+      <tr><td>الفيديو والصوت</td><td>ما يقدرش يتفرج على فيديو ولا يسمع صوت. بيستخدم skill اسمها watch.</td><td>يقدر يتفرج على الفيديو ويسمع الصوت.</td></tr>
+      <tr><td>الصور</td><td>بيرسم صور بسيطة بالكود. ما يقدرش يعمل صور حقيقية.</td><td>بيعمل صور بأي شكل.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</details>
+
+<!-- ================= 01 ================= -->
+<section class="guide" id="setup">
+  <div class="g-head">
+    <div class="g-num">01</div>
+    <h2 class="serif">جهّز الـ app</h2>
+    <p>بتعمل ده مرة واحدة بس.</p>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <h3>اشترك في باقة مدفوعة</h3>
+      <div class="only claude"><p>ادخل على <a href="https://claude.ai/upgrade">claude.ai/upgrade</a>. اختار <strong>Pro</strong> أو <strong>Max</strong>.</p></div>
+      <div class="only chatgpt"><p>Codex موجود في كل باقات ChatGPT. عشان يتفرج على الفيديو، اختار <strong>Plus</strong> أو <strong>Pro</strong>. ادخل على <a href="https://chatgpt.com/#pricing">chatgpt.com</a>.</p></div>
+    </li>
+
+    <li>
+      <h3>نزّل الـ desktop app</h3>
+      <div class="only claude"><p>نزّل الـ app من <a href="https://claude.ai/download">claude.ai/download</a>. سطّبه. اعمل تسجيل دخول.</p>
+        <figure class="fig"><div class="img"><img src="../assets/img/download-claude.jpg" alt="صفحة تحميل Claude فيها زرار Download للماك والويندوز" loading="lazy" width="1600" height="1000">
+          <i class="pin" style="--x:50.5%;--y:47.9%">1</i><i class="pin" style="--x:50.5%;--y:56.6%">2</i></div>
+          <ol><li><i>1</i>للماك</li><li><i>2</i>للويندوز</li></ol></figure></div>
+      <div class="only chatgpt"><p>نزّل الـ app من <a href="https://chatgpt.com/download/">chatgpt.com/download</a>. سطّبه. اعمل تسجيل دخول. اختار <strong>Codex</strong>.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>الـ app بعد تسجيل الدخول
+          <div class="callouts"><span><i>1</i>Codex في القايمة الجانبية</span></div></div></div></div>
+    </li>
+
+    <li>
+      <h3>اعمل فولدر فاضي</h3>
+      <p>اعمل فولدر لكل فيديو. مثلًا: <strong><bdi>Documents › Videos › my-first-video</bdi></strong>. سيبه فاضي دلوقتي.</p>
+    </li>
+
+    <li>
+      <h3>افتح الفولدر في الـ app</h3>
+      <div class="only claude"><p>اختار <strong>Code</strong>. اختار <strong>Local</strong>. دوس <strong>Open folder</strong>. اختار فولدر الفيديو.</p>
+        <div class="shot"><div><b>SCREENSHOT · CLAUDE</b>تاب Code وفيه الفولدر مفتوح
+          <div class="callouts"><span><i>1</i>Code</span><span><i>2</i>Local</span><span><i>3</i>Open folder</span><span><i>4</i>خانة الرسالة</span></div></div></div></div>
+      <div class="only chatgpt"><p>في Codex، دوس <strong>Open folder</strong>. اختار فولدر الفيديو.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>Codex وفيه الفولدر مفتوح
+          <div class="callouts"><span><i>1</i>Open folder</span><span><i>2</i>اسم الفولدر</span><span><i>3</i>خانة الرسالة</span></div></div></div></div>
+    </li>
+
+    <li>
+      <h3>خلّي الـ AI يسطّب البرامج</h3>
+      <p>انسخ الرسالة دي وابعتها. لما الـ AI يطلب يشغّل أمر، اقرا الطلب. ما تكتبش الباسورد بتاعك في الشات.</p>
+      <div class="prompt"><div class="lbl">التجهيز<button class="copy" type="button" aria-label="انسخ رسالة التجهيز">انسخ</button></div><pre>جهّز الفولدر ده لشغل الفيديو.
+1. شوف أنهي برامج من دول عندي: Node.js 22.19 أو أحدث، Python 3.10 أو أحدث، ffmpeg و yt-dlp.
+2. اعرض لي كل برنامج ناقص، جاي منين، وهيغيّر إيه على الجهاز. استنى موافقتي.
+3. سطّب البرامج اللي وافقت عليها.
+4. اعمل الفولدرات دي: footage، references، assets، sound، drafts، final.
+5. لو محتاج الباسورد بتاعي، وقّف وقولّي ليه.
+6. اكتب القواعد دي في <span class="claude">CLAUDE.md</span><span class="chatgpt">AGENTS.md</span> وامشي عليها في كل مهمة:
+   - الملفات اللي إنت بس بتقراها أو بتكتبها تبقى Markdown (.md).
+   - أي حاجة لازم أقراها أو أراجعها أو أختار منها، اعملها صفحة HTML وافتحهالي في المتصفح.
+7. اديني لستة قصيرة باللي سطّبته.</pre></div>
+      <p>من دلوقتي، الـ AI هيحفظ ملاحظاته في ملفات .md. ولما تحتاج تقرا أو تختار حاجة، هيفتحلك صفحة في المتصفح.</p>
+      <p>انسخ الكليبات بتاعتك في فولدر <strong>footage</strong>. لو سجّلت الصوت على مايك لوحده، انسخ ملف الصوت كمان. خلّي الملفات الأصلية زي ما هي.</p>
+      <div class="shot"><div><b>SCREENSHOT</b>فولدر الفيديو في Finder أو File Explorer
+        <div class="callouts"><span><i>1</i>الستة فولدرات الجديدة</span><span><i>2</i>الكليبات جوّه footage</span></div></div></div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= 02 ================= -->
+<section class="guide" id="skills">
+  <div class="g-head">
+    <div class="g-num">02</div>
+    <h2 class="serif">سطّب الـ skills بتاعة الفيديو</h2>
+    <p>الـ skill بتعلّم الـ AI شغلانة واحدة.</p>
+  </div>
+
+  <div class="skills">
+    <div class="row"><div class="nm"><a href="https://github.com/heygen-com/hyperframes">HyperFrames</a></div><div><div class="what">بتبني الفيديو بالكود وتطلّعه MP4. فيها حوالي 450 جزء جاهز.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/WalidZein/make-videos-with-ai/tree/main/skills/storyboard">storyboard</a></div><div><div class="what">بتخطط الفيديو معاك: style sheet و storyboard وملف بكل قرار.</div><div class="for">الـ skill بتاعتي، عملتها للدليل ده.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/Barty-Bart/motion-graphics">sound-effects</a></div><div><div class="what">بتحط sound effects من مكتبة مجانية، وتظبط علو الصوت.</div></div></div>
+    <div class="row"><div class="nm"><a href="https://github.com/LottieFiles/motion-design-skill">motion-design</a></div><div><div class="what">بتعلّمه توقيت كويس وحركة ناعمة.</div></div></div>
+    <div class="row claude"><div class="nm"><a href="https://github.com/bradautomates/claude-video">watch</a></div><div><div class="what">بتحوّل الفيديو لصور وكلام مكتوب، عشان Claude يقدر يقراه.</div><div class="for">لـ Claude بس. ChatGPT مش محتاجها.</div></div></div>
+  </div>
+
+  <ol class="steps">
+    <li>
+      <h3>ابعت رسالة التسطيب</h3>
+      <div class="prompt claude"><div class="lbl">سطّب الـ skills · Claude<button class="copy" type="button" aria-label="انسخ رسالة التسطيب لـ Claude">انسخ</button></div><pre>سطّب الـ skills دي في الفولدر ده بس. اقرا صفحة GitHub بتاعة كل واحدة، وامشي على خطوات التسطيب اللي فيها.
+- HyperFrames، الـ core skills: https://github.com/heygen-com/hyperframes
+- storyboard: https://github.com/WalidZein/make-videos-with-ai
+- sound-effects بس، من https://github.com/Barty-Bart/motion-graphics
+- motion-design: https://github.com/LottieFiles/motion-design-skill
+- watch: https://github.com/bradautomates/claude-video
+اسألني قبل ما تسطّب أي حاجة لكل المشاريع بتاعتي.
+قولّي كل أمر تسطيب بيعمل إيه قبل ما تشغّله.
+في الآخر، اديني أسامي الـ skills.</pre></div>
+      <div class="prompt chatgpt"><div class="lbl">سطّب الـ skills · ChatGPT<button class="copy" type="button" aria-label="انسخ رسالة التسطيب لـ ChatGPT">انسخ</button></div><pre>سطّب الـ skills دي في الفولدر ده بس، عشان Codex يقدر يستخدمها. اقرا صفحة GitHub بتاعة كل واحدة، وامشي على خطوات التسطيب اللي فيها.
+- HyperFrames، الـ core skills: https://github.com/heygen-com/hyperframes
+- storyboard: https://github.com/WalidZein/make-videos-with-ai
+- sound-effects بس، من https://github.com/Barty-Bart/motion-graphics
+- motion-design: https://github.com/LottieFiles/motion-design-skill
+اسألني قبل ما تسطّب أي حاجة لكل المشاريع بتاعتي.
+قولّي كل أمر تسطيب بيعمل إيه قبل ما تشغّله.
+في الآخر، اديني أسامي الـ skills.</pre></div>
+      <div class="example claude"><span>المفروض تشوف</span><code>hyperframes, storyboard, sound-effects, motion-design, watch</code></div>
+      <div class="example chatgpt"><span>المفروض تشوف</span><code>hyperframes, storyboard, sound-effects, motion-design</code></div>
+    </li>
+
+    <li>
+      <h3>اقفل الـ app وافتحه تاني</h3>
+      <p>اقفل الـ app. افتحه تاني. افتح فولدر الفيديو.</p>
+    </li>
+
+    <li>
+      <h3>جرّب تطلّع فيديو</h3>
+      <div class="prompt"><div class="lbl">تجربة export<button class="copy" type="button" aria-label="انسخ رسالة التجربة">انسخ</button></div><pre>استخدم HyperFrames. اعمل فيديو طولي 5 ثواني، 1080 × 1920. اكتب كلمة "Hello" على خلفية أحمر غامق. اعمله export في drafts/hello.mp4. افتحلي الملف.</pre></div>
+      <p>المفروض تشوف فيديو أحمر مكتوب عليه “Hello”. لو ظهر error، ابعت: <em>“صلّح أول error. وجرّب نفس التجربة تاني.”</em></p>
+    </li>
+
+    <li>
+      <h3>اتأكد إن الـ AI فاهم كلامك</h3>
+      <div class="only claude">
+        <p>كليبات الكاميرا غالبًا ما فيهاش ترجمة مكتوبة. الـ watch skill محتاجة برنامج على جهازك يحوّل الكلام لنص.</p>
+        <div class="prompt"><div class="lbl">تجربة الكلام · Claude<button class="copy" type="button" aria-label="انسخ تجربة الكلام لـ Claude">انسخ</button></div><pre>استخدم الـ watch skill. حوّل الكلام لنص على جهازي. ما تبعتش الكليبات لأي خدمة تانية من غير موافقتي.
+جرّب أول 10 ثواني من كليب واحد في فولدر footage. ورّيني الكلام بالظبط ووقت كل جملة.
+لو مش قادر تعمل كده، وقّف وقولّي محتاج إيه.</pre></div>
+        <p>راجع الكلام. لو بتتكلم عربي، جرّب كليب بالعربي. الخطوة دي اتجربت على Mac بس.</p>
+      </div>
+      <div class="only chatgpt">
+        <p>اختار موديل <strong><bdi>GPT‑6.3 Astra</bdi></strong>. ارفق كليب واحد MP4 أو WebM. أقصى حجم 512 MB.</p>
+        <div class="prompt"><div class="lbl">تجربة الكلام · ChatGPT<button class="copy" type="button" aria-label="انسخ تجربة الكلام لـ ChatGPT">انسخ</button></div><pre>اتفرج على الكليب اللي بعته. قولّي أول جملة قلتها ووقتها. وقولّي أنا بعمل إيه في الكادر.</pre></div>
+        <p>لو الكليب أكبر، اطلب من Codex يعمل نسخة أصغر للمراجعة، بنفس التوقيتات بتاعة الأصلي.</p>
+        <div class="shot"><div><b>SCREENSHOT · CHATGPT</b>قايمة الموديل وزرار الإرفاق
+          <div class="callouts"><span><i>1</i>الموديل: GPT‑6.3 Astra</span><span><i>2</i>إرفاق</span></div></div></div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= 03 ================= -->
+<section class="guide" id="make">
+  <div class="g-head">
+    <div class="g-num">03</div>
+    <h2 class="serif">اعمل الفيديو</h2>
+    <p>إنت بتقرر. الـ AI بيبني.</p>
+  </div>
+  <div class="flow"><b>خطّط</b> ← <b>راجع نسخة صغيرة</b> ← <b>طلّع النسخة الكاملة</b></div>
+
+  <h3 class="serif part">الجزء الأول · التخطيط</h3>
+  <ol class="steps">
+    <li>
+      <h3>طلّع الكلام المكتوب من الكليبات</h3>
+      <div class="prompt"><div class="lbl">الكليبات<button class="copy" type="button" aria-label="انسخ رسالة الكليبات">انسخ</button></div><pre><span class="claude">استخدم الـ watch skill وحوّل الكلام لنص على جهازي. </span>اتفرج على كل كليب في فولدر footage. لكل كليب اكتب:
+- الكلام اللي قلته بالظبط، ووقت بداية كل جملة
+- أنا بعمل إيه في الكادر
+- الغلطات والجمل اللي اتكررت
+خلّي كلامي بلغتي زي ما هو. احفظه في clips.md.
+اعمل صفحة فيها كل كليب والكلام بتاعه، وافتحهالي في المتصفح.</pre></div>
+      <div class="only chatgpt"><p>لو Codex ما عرفش يفتح كليب، ارفقه في الرسالة.</p></div>
+    </li>
+
+    <li>
+      <h3>ظبّط صوت المايك على الفيديو</h3>
+      <p>الخطوة دي بس لو سجّلت الصوت على مايك لوحده.</p>
+      <div class="prompt"><div class="lbl">المايك<button class="copy" type="button" aria-label="انسخ رسالة المايك">انسخ</button></div><pre>ظبّط ملف المايك على كل كليب. اعمل عيّنة 10 ثواني فيها صورة الكاميرا وصوت المايك. افتحهالي. استنى موافقتي.</pre></div>
+      <p>شغّل العيّنة. الشفايف لازم تمشي مع الصوت.</p>
+    </li>
+
+    <li>
+      <h3>اختار أحسن take</h3>
+      <div class="prompt"><div class="lbl">الـ cut list<button class="copy" type="button" aria-label="انسخ رسالة الـ cut list">انسخ</button></div><pre>اعمل صفحة فيها كل جملة من السكريبت بتاعي ومعاها كل الـ takes بتاعتها. لازم أقدر أشغّل كل take من الصفحة. افتحهالي في المتصفح.
+استنى اختياراتي. احفظها في cut-list.md.</pre></div>
+      <div class="example"><span>سطر من الصفحة</span><code>3 · “AI can edit now” · clip_0942.mp4 · 12.40 – 15.10</code></div>
+    </li>
+
+    <li>
+      <h3>وصّف ستايل عاجبك</h3>
+      <p>هات من 1 لـ 3 فيديوهات شكلها عاجبك. حطّهم في فولدر <strong>references</strong>.</p>
+      <div class="prompt"><div class="lbl">الـ references<button class="copy" type="button" aria-label="انسخ رسالة الـ references">انسخ</button></div><pre><span class="claude">استخدم الـ watch skill. </span>ادرس كل فيديو في فولدر references. وصّف بس اللي إنت شايفه<span class="chatgpt"> وسامعه</span>: الألوان، الخطوط، توزيع العناصر، سرعة الحركة، الحركات اللي بتتكرر<span class="chatgpt">، الأصوات</span>.
+اكتب جنب اسم كل خط إنه تخمين. احفظه في references.md.
+اعمل صفحة فيها صورة من كل فيديو والوصف بتاعه، وافتحهالي في المتصفح.</pre></div>
+      <div class="only claude"><p>Claude ما بيسمعش الـ references. ضيف جملة واحدة عن الأصوات اللي عاجباك.</p></div>
+      <div class="v04"><em>في Video 04</em>استخدمت مكتبة ستايلات أنا جامعها، زي <bdi>“Red Paper Tabletop”</bdi> و <bdi>“Follow the Line”</bdi>.</div>
+    </li>
+
+    <li>
+      <h3>اختار الشكل: الـ style sheet</h3>
+      <p>الـ style sheet صفحة ويب. بتوريك كل لحظة مهمة كأنيميشن قصير، ومعاها اختيارات.</p>
+      <div class="prompt"><div class="lbl">الـ style sheet<button class="copy" type="button" aria-label="انسخ رسالة الـ style sheet">انسخ</button></div><pre>استخدم الـ storyboard skill. اعمل style sheet من references.md و cut-list.md.
+لكل لحظة مهمة، اعمل 3 اختيارات كأنيميشن قصير: A و B و C. استخدم صور مؤقتة دلوقتي.
+استخدم خطوط من Google Fonts أو Fontshare.
+افتحلي الصفحة في المتصفح. استنى ردّي.
+احفظ كل اختيار من اختياراتي في DECISIONS.md بالتاريخ.</pre></div>
+      <div class="example"><span>مثال لرد</span>اللحظة 2: B. كبّر الكلام.</div>
+      <figure class="fig"><div class="img"><img src="../assets/img/stylesheet.jpg" alt="لحظة من الـ style sheet بتاع Video 04: الـ take على الشمال، والوصف واختيارين على اليمين" loading="lazy" width="1600" height="1075">
+        <i class="pin" style="--x:39%;--y:68.7%">1</i><i class="pin" style="--x:75%;--y:9%">2</i><i class="pin" style="--x:39%;--y:78%">3</i><i class="pin" style="--x:89%;--y:9%">4</i></div>
+        <ol><li><i>1</i>الاختيارات</li><li><i>2</i>تشغيل</li><li><i>3</i>ملاحظاتك</li><li><i>4</i>انسخ ملاحظاتك للـ AI</li></ol>
+        <figcaption>الـ style sheet بتاع Video 04 بعد 13 جولة.</figcaption></figure>
+    </li>
+
+    <li>
+      <h3>راجع كل جملة: الـ storyboard</h3>
+      <p>الـ storyboard بيوريك كل جملة في الفيديو ككادر: الصورة، الكلام، الأنيميشن والصوت.</p>
+      <div class="prompt"><div class="lbl">الـ storyboard<button class="copy" type="button" aria-label="انسخ رسالة الـ storyboard">انسخ</button></div><pre>استخدم الـ storyboard skill. اعمل الـ storyboard من cut-list.md و DECISIONS.md.
+اعرض كادر لكل جملة: الكليب بتاعي، والأنيميشن بالستايل اللي اخترته، والـ sound effects.
+افتحلي الصفحة في المتصفح. استنى موافقتي قبل ما تبني الفيديو.</pre></div>
+      <figure class="fig"><div class="img"><img src="../assets/img/storyboard.jpg" alt="الـ storyboard التجريبي: كل جزء فيه كادر، والجملة، والصوت، وخانة تعليق" loading="lazy" width="1600" height="1200">
+        <i class="pin" style="--x:19%;--y:32%">1</i><i class="pin" style="--x:73%;--y:33%">2</i><i class="pin" style="--x:34%;--y:51%">3</i><i class="pin" style="--x:26%;--y:56.4%">4</i></div>
+        <ol><li><i>1</i>الكادر</li><li><i>2</i>الجملة</li><li><i>3</i>شغّل الصوت</li><li><i>4</i>تعليقك</li></ol>
+        <figcaption>الـ storyboard التجريبي اللي جاي مع الـ skill.</figcaption></figure>
+      <p>اكتب تعليق على كل كادر عايز تغيّره. في آخر الصفحة دوس <strong>Copy all comments</strong>، والزقهم في الشات.</p>
+    </li>
+  </ol>
+
+  <h3 class="serif part">الجزء التاني · البناء</h3>
+  <ol class="steps" style="counter-reset:s 6">
+    <li>
+      <h3>جهّز الصور</h3>
+      <div class="only claude">
+        <p><a href="https://support.claude.com/en/articles/9002504-can-claude-produce-images">Claude بيرسم أيقونات ورسوم بيانية وزراير بالكود</a>. ما يقدرش يعمل صور حقيقية.</p>
+        <ul>
+          <li>للأيقونة أو الشكل البسيط، اطلب من Claude يرسمه بالكود.</li>
+          <li>للصورة الحقيقية، اعملها في app تاني، واحفظها في فولدر <strong>assets</strong>.</li>
+        </ul>
+      </div>
+      <div class="only chatgpt">
+        <p>اطلب صورة واحدة الأول. راجع الستايل. بعدين اطلب الباقي.</p>
+        <div class="prompt"><div class="lbl">الصور<button class="copy" type="button" aria-label="انسخ رسالة الصور">انسخ</button></div><pre>اعمل أول صورة الـ storyboard محتاجها. احفظها في فولدر assets. استنى موافقتي قبل ما تعمل الباقي. استخدم خلفية شفافة بس للحاجات المقصوصة.</pre></div>
+        <p>لو Codex ما عرفش يعمل صور، اعملها في ChatGPT واحفظ كل ملف في <strong>assets</strong>.</p>
+      </div>
+      <div class="v04"><em>في Video 04</em>الماوس وزرار الـ Skip والـ dial اترسموا بالكود.</div>
+      <p>اختياري: الـ skill المدفوعة <a href="https://github.com/higgsfield-ai/skills">higgsfield-generate</a> بتعمل فيديو بالـ AI، زي زاوية كاميرا جديدة. اسأل عن السعر قبل كل مرة.</p>
+    </li>
+
+    <li>
+      <h3>حط الـ sound effects</h3>
+      <div class="prompt"><div class="lbl">الصوت<button class="copy" type="button" aria-label="انسخ رسالة الصوت">انسخ</button></div><pre>استخدم الـ sound-effects skill. حط صوت بس في المكان اللي بيفيد المشاهد. خلّي صوتي واضح.
+اعمل صفحة فيها كل صوت ووقته. لازم أقدر أشغّل كل صوت من الصفحة. افتحهالي في المتصفح.
+استنى موافقتي. احفظ اللستة اللي وافقت عليها في sound/cues.md.</pre></div>
+      <div class="only claude"><p>Claude ما بيسمعش النتيجة. اسمع بنفسك، على سماعات وعلى سبيكر الموبايل.</p></div>
+      <div class="only chatgpt"><p>اطلب من Codex يسمع الـ mix. وبعدين اسمع بنفسك، على سماعات وعلى سبيكر الموبايل.</p></div>
+    </li>
+
+    <li>
+      <h3>طلّع نسخة 480p</h3>
+      <p>النسخة الصغيرة بتطلع بسرعة. لاقي المشاكل وهي صغيرة.</p>
+      <div class="prompt"><div class="lbl">الـ draft<button class="copy" type="button" aria-label="انسخ رسالة الـ draft">انسخ</button></div><pre>استخدم HyperFrames. ابني الفيديو من cut-list.md و DECISIONS.md والصور اللي وافقت عليها في assets و sound/cues.md.
+اعمله export بـ 480 × 854، و 30 frame في الثانية، في فولدر drafts.
+استخدم أول اسم مش مستخدم: draft-v01.mp4، draft-v02.mp4 وهكذا. ما تكتبش فوق أي ملف. افتحلي الـ draft.</pre></div>
+    </li>
+
+    <li>
+      <h3>راجع وصلّح</h3>
+      <p>اتفرج على الـ draft. اكتب كل ملاحظة ومعاها الوقت. ابعت كل الملاحظات في رسالة واحدة.</p>
+      <div class="example"><span>مثال لملاحظة</span>عند 0:42، الكلام صغير قوي.</div>
+      <div class="only claude"><p>بعدها ابعت: <em>“استخدم الـ watch skill على الـ draft الجديد. اتأكد من كل ملاحظة.”</em></p></div>
+      <div class="only chatgpt"><p>بعدها ابعت: <em>“اتفرج على الـ draft الجديد. اتأكد من كل ملاحظة.”</em></p></div>
+      <p>كرّر ده لحد ما الـ draft يعجبك.</p>
+      <div class="v04"><em>في Video 04</em>Claude بنى الفيديو، و AI تاني اتفرج على كل draft وراجعه.</div>
+    </li>
+  </ol>
+
+  <h3 class="serif part">الجزء التالت · التشطيب</h3>
+  <ol class="steps" style="counter-reset:s 10">
+    <li>
+      <h3>طلّع النسخة الكاملة</h3>
+      <div class="prompt"><div class="lbl">الـ export النهائي<button class="copy" type="button" aria-label="انسخ رسالة الـ export النهائي">انسخ</button></div><pre>اعمل صفحة فيها كل ملف في فولدر drafts. لازم أقدر أشغّل كل draft من الصفحة. افتحهالي في المتصفح. استنى لحد ما أقولك وافقت على أنهي واحد.
+بعدها اعمل export للنسخة دي بـ 1080 × 1920 من الكليبات الأصلية، مش من الـ draft. ما تغيّرش القطع ولا التوقيت ولا الأصوات.
+احفظها في فولدر final بأول اسم مش مستخدم: final-v01.mp4، final-v02.mp4 وهكذا.</pre></div>
+      <div class="v04"><em>في Video 04</em>النسخة النهائية طلعت من كليبات الـ 4K. النسخة الصغيرة لما تتكبّر بتبان مش حادّة.</div>
+    </li>
+
+    <li>
+      <h3>راجع قبل ما تنشر</h3>
+      <div class="prompt"><div class="lbl">المراجعة الأخيرة<button class="copy" type="button" aria-label="انسخ رسالة المراجعة الأخيرة">انسخ</button></div><pre>راجع أحدث ملف في فولدر final.
+1. راجع كل الـ frames: فيه flash أو frame واقف؟ اكتب الأوقات.
+2. راجع إملاء كل الكلام اللي على الشاشة.
+3. قيس علو الصوت. الهدف بتاعي حوالي -14 LUFS.
+اعمل صفحة تقرير فيها اسم الملف، وكل مشكلة، ووقتها، وصورة من الـ frame. افتحهالي في المتصفح.
+اسألني قبل ما تغيّر الصوت اللي وافقت عليه.</pre></div>
+      <p>ابعت الملف على موبايلك. افتح معاينة البوست في Instagram أو TikTok. اتأكد إن زراير الـ app مش مغطية الكلام.</p>
+      <div class="shot"><div><b>SCREENSHOT</b>معاينة البوست على الموبايل
+        <div class="callouts"><span><i>1</i>زراير الـ app</span><span><i>2</i>الكلام بعيد عن الزراير</span></div></div></div>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= LINKS ================= -->
+<section class="guide" id="links" style="padding-bottom:0">
+  <div class="g-head plain"><h2 class="serif">كل اللينكات</h2></div>
+  <div class="table-box">
+  <table class="compare links">
+    <tbody>
+      <tr><td>Claude app</td><td><a href="https://claude.ai/download">claude.ai/download</a></td></tr>
+      <tr><td>ChatGPT app (Codex)</td><td><a href="https://chatgpt.com/download/">chatgpt.com/download</a></td></tr>
+      <tr><td>HyperFrames</td><td><a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyperframes</a></td></tr>
+      <tr><td>storyboard</td><td><a href="https://github.com/WalidZein/make-videos-with-ai">github.com/WalidZein/make-videos-with-ai</a></td></tr>
+      <tr><td>sound-effects</td><td><a href="https://github.com/Barty-Bart/motion-graphics">github.com/Barty-Bart/motion-graphics</a></td></tr>
+      <tr><td>motion-design</td><td><a href="https://github.com/LottieFiles/motion-design-skill">github.com/LottieFiles/motion-design-skill</a></td></tr>
+      <tr><td>watch (Claude)</td><td><a href="https://github.com/bradautomates/claude-video">github.com/bradautomates/claude-video</a></td></tr>
+      <tr><td>higgsfield-generate (مدفوعة)</td><td><a href="https://github.com/higgsfield-ai/skills">github.com/higgsfield-ai/skills</a></td></tr>
+      <tr><td>خطوط</td><td><a href="https://fonts.google.com">Google Fonts</a> · <a href="https://www.fontshare.com">Fontshare</a></td></tr>
+      <tr><td>أصوات مجانية</td><td><a href="https://freesound.org">Freesound</a> (Creative Commons 0) · <a href="https://kenney.nl/assets/category:Audio">Kenney</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="font-size:13px;color:var(--ink-3)">التراخيص والأسعار بتتغير. راجع كل موقع قبل ما تنشر فيديو لشغل تجاري.</p>
+</section>
+
+</main>
+
+<footer><div class="wrap">اعمل الفيديو بالـ AI · <a href="https://github.com/WalidZein/make-videos-with-ai">الكود على GitHub</a></div></footer>
+<script src="../assets/guide.js"></script>
+</body>
+</html>
